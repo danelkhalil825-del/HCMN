@@ -35,9 +35,10 @@
         .search {
             flex: 1;
             max-width: 400px;
-            margin: 0 2rem;
+            margin: 0rem 0rem 0rem 4.5rem; 
             position: relative;
-            align: center;
+            align-self: center;
+
         }
         .search input {
             width: 100%;
@@ -49,12 +50,17 @@
         }
         .header-icons {
             display: flex;
-            gap: 1rem;
+            gap: 2rem;
         }
         .header-icons a {
             color: white;
             text-decoration: none;
             font-size: 1.2rem;
+            transition: color 0.3s, text-decoration 0.3s;
+        }
+        .header-icons a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
         }
         nav {
             background-color: #f8f8f8;
@@ -76,9 +82,11 @@
             color: #333;
             text-decoration: none;
             font-weight: 500;
+            transition: color 0.3s, transform 0.3s;
         }
         nav a:hover {
             color: #e74c3c;
+            transform: scale(1.05);
         }
         .hero {
             position: relative;
@@ -206,6 +214,11 @@
         <div class="search">
             <input type="text" placeholder="Search for products...">
         </div>
+        <div class="header-icons">
+            <a href="#account">Account</a>
+            <a href="#wishlist">Wishlist</a>
+            <a href="#cart">Cart</a>
+        </div>
     </header>
     <nav>
         <ul>
@@ -327,5 +340,3 @@
     </footer>
 </body>
 </html>
-
-
